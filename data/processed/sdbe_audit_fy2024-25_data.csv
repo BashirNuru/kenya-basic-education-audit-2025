@@ -1,0 +1,119 @@
+section,indicator,fiscal_year,budget_or_target,actual,variance,pct_of_budget_or_target,unit,pdf_page,source,note
+Budget vs actual - receipts,Exchequer releases,2024/25,134095090656,131056553483,3038537173,97.7,Kshs,67,Statement of Comparison of Budget and Actual Amounts,"Original budget 139,296,122,192"
+Budget vs actual - receipts,Transfers from other government entities (donors),2024/25,530000000,305173013,224826987,57.6,Kshs,67,Statement of Comparison of Budget and Actual Amounts,"KfW 52,983,793; Kuwait Fund 252,189,220 (p.86)"
+Budget vs actual - receipts,Miscellaneous income,2024/25,2138000000,2143908540,-5908540,100.3,Kshs,67,Statement of Comparison of Budget and Actual Amounts,
+Budget vs actual - receipts,Total receipts,2024/25,136763090656,133505635036,3257455620,97.6,Kshs,67,Statement of Comparison of Budget and Actual Amounts,"Original budget 142,263,122,192; Auditor-General: under-funding Kshs 3,257,455,620 (p.56)"
+Budget vs actual - receipts,Total receipts (prior year),2023/24,155358042736,145971103485,9386939251,94.0,Kshs,105,Appendix I - prior-year audit issues,"Under-funding Kshs 9,386,939,251 (6%)"
+Budget vs actual - payments,Compensation of employees,2024/25,5017964868,4986386595,31578273,99.4,Kshs,67,Statement of Comparison of Budget and Actual Amounts,
+Budget vs actual - payments,Use of goods and services,2024/25,8789863461,8572783380,217080081,97.5,Kshs,67,Statement of Comparison of Budget and Actual Amounts,
+Budget vs actual - payments,Transfers to other government units,2024/25,37129247429,35585067048,1544180381,95.8,Kshs,67,Statement of Comparison of Budget and Actual Amounts,
+Budget vs actual - payments,Other grants and transfers,2024/25,85419793027,85380699783,39093244,100.0,Kshs,67,Statement of Comparison of Budget and Actual Amounts,
+Budget vs actual - payments,Acquisition of assets,2024/25,406221871,619251314,-213029443,152.4,Kshs,67,Statement of Comparison of Budget and Actual Amounts,"Over budget by 213,029,443 (152%) - paid for motor vehicles procured in FY2023/24 (p.56, 68)"
+Budget vs actual - payments,Total payments,2024/25,136763090656,135144188119,1618902537,98.8,Kshs,67,Statement of Comparison of Budget and Actual Amounts,
+Programme execution,Primary Education (programme),2024/25,29470603004,28326964349,1143638655,96.1,Kshs,70,Budget Execution by Programmes and Sub-Programmes,programme total
+Programme execution,Free Primary Education,2024/25,24016161847,22765172752,1250989095,94.8,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Special Needs Education (primary),2024/25,781248083,827658644,-46410561,105.9,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Early Child Development and Education,2024/25,18448319,18335711,112608,99.4,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Primary Teachers Training and In-servicing,2024/25,429469379,419343498,10125881,97.6,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Alternative Basic Adult & Continuing Education,2024/25,55275376,53989599,1285777,97.7,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,"School Health, Nutrition and Meals",2024/25,3600000000,3542464150,57535850,98.4,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Expanding Education Opportunities in ASALs,2024/25,570000000,699999997,-129999997,122.8,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Secondary Education (programme),2024/25,89808502018,89765804713,42697305,100.0,Kshs,70,Budget Execution by Programmes and Sub-Programmes,programme total
+Programme execution,Free Day Secondary Education,2024/25,89004229349,88981200932,23028417,100.0,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Secondary Teachers Education Services,2024/25,231689981,231689979,2,100.0,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Secondary Teachers In-Service,2024/25,372582688,366993910,5588778,98.5,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Special Needs Education (secondary),2024/25,200000000,185919893,14080107,93.0,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Quality Assurance and Standards (programme),2024/25,12543144316,12340365245,202779071,98.4,Kshs,70,Budget Execution by Programmes and Sub-Programmes,programme total
+Programme execution,Curriculum Development,2024/25,1458221559,1256891016,201330543,86.2,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Examination and Certification,2024/25,9796814577,9796814577,0,100.0,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Co-Curriculum Activities,2024/25,1288108180,1286659653,1448527,99.9,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,"General Administration, Planning and Support (programme)",2024/25,4940841318,4711053811,229787507,95.3,Kshs,70,Budget Execution by Programmes and Sub-Programmes,programme total
+Programme execution,Headquarters Administrative Services,2024/25,1869884116,1814393581,55490535,97.0,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,County Administrative Services,2024/25,3070957202,2896660231,174296971,94.3,Kshs,70,Budget Execution by Programmes and Sub-Programmes,sub-programme
+Programme execution,Grand total,2024/25,136763090656,135144188119,1618902537,98.8,Kshs,70,Budget Execution by Programmes and Sub-Programmes,programme total
+Statement of financial performance,Transfers from Exchequer - recurrent,2024/25,,115624948632,,,Kshs,86,Statement of Financial Performance,
+Statement of financial performance,Transfers from Exchequer - development,2024/25,,15431604851,,,Kshs,86,Statement of Financial Performance,
+Statement of financial performance,Transfers from Exchequer - total,2024/25,,131056553483,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,Transfers from domestic and foreign partners,2024/25,,305173013,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,Miscellaneous income,2024/25,,2143908540,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,Total revenue,2024/25,,133505635036,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,Employee costs,2024/25,,4986386595,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,Use of goods and services,2024/25,,8684870443,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,of which other operating expenses,2024/25,,8333546215,,,Kshs,88,Statement of Financial Performance,
+Statement of financial performance,of which hospitality supplies and services,2024/25,,43451136,,,Kshs,88,Statement of Financial Performance,
+Statement of financial performance,Transfers to other Government entities,2024/25,,35585067048,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,to SAGAs & State Corporations,2024/25,,7284293692,,,Kshs,88,Statement of Financial Performance,
+Statement of financial performance,to other Central Government entities,2024/25,,13231692256,,,Kshs,88,Statement of Financial Performance,
+Statement of financial performance,to Projects,2024/25,,15069081100,,,Kshs,88,Statement of Financial Performance,
+Statement of financial performance,Depreciation and amortisation,2024/25,,124760734,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,Other grants and subsidies,2024/25,,85380699783,,,Kshs,63,Statement of Financial Performance,
+Statement of financial performance,of which subsidies to public entities,2024/25,,85363199783,,,Kshs,89,Statement of Financial Performance,
+Statement of financial performance,of which scholarships,2024/25,,13000000,,,Kshs,89,Statement of Financial Performance,
+Statement of financial performance,Total expenses (as printed),2024/25,,134761574602,,,Kshs,63,Statement of Financial Performance,"Line items sum to 134,761,784,603 (Kshs 210,001 more than printed total); deficit of 1,256,149,566 matches the line items"
+Statement of financial performance,Deficit for the year,2024/25,,-1256149566,,,Kshs,63,Statement of Financial Performance,
+Statement of financial position (30 June 2025 vs 1 July 2024),Cash and cash equivalents,2024/25,3321926644,1593911587,1728015057,48.0,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),Receivables from non-exchange transactions,2024/25,310391695,293486564,16905131,94.6,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),"Property, plant and equipment",2024/25,665923291,541162557,124760734,81.3,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),Total assets,2024/25,4298241630,2428560709,1869680921,56.5,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),Trade and other payables,2024/25,833112754,325948503,507164251,39.1,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),Refundable deposits,2024/25,544399323,440500150,103899173,80.9,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),Total liabilities,2024/25,1377511077,766448653,611062424,55.6,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Statement of financial position (30 June 2025 vs 1 July 2024),Net assets,2024/25,2920730552,1662112055,1258618497,56.9,Kshs,64,Statement of Financial Position,budget_or_target column = opening balance 1 Jul 2024; actual = closing 30 Jun 2025
+Capitation,Free Primary Education (FPE) capitation,2023/24 vs 2024/25,9047709890,7606873521,1440836369,84.1,Kshs,"54-55,105","Auditor-General report, Basis for Qualified Opinion; Appendix I",budget_or_target column = FY2023/24 amount; actual = FY2024/25 amount; both years flagged as unconfirmed
+Capitation,Junior Secondary Education (JSE) capitation,2023/24 vs 2024/25,30996376724,30443329679,553047045,98.2,Kshs,"54-55,105","Auditor-General report, Basis for Qualified Opinion; Appendix I",budget_or_target column = FY2023/24 amount; actual = FY2024/25 amount; both years flagged as unconfirmed
+Capitation,Free Day Secondary Education (FDSE) capitation,2023/24 vs 2024/25,63952370146,54756266042,9196104104,85.6,Kshs,"54-55,105","Auditor-General report, Basis for Qualified Opinion; Appendix I",budget_or_target column = FY2023/24 amount; actual = FY2024/25 amount; both years flagged as unconfirmed
+Capitation,Total capitation not confirmed by auditor,2024/25,,92806469242,,,Kshs,55,Basis for Qualified Opinion item 2,NEMIS enrolment not verified by Sub-County Directors
+Programme for Results (KPEEL),PforR School feeding programme,2024/25,3503096064,1390890685,2112205379,39.7,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Programme for Results (KPEEL),PforR JSS capitation,2024/25,29606877358,29556442384,50434974,99.8,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Programme for Results (KPEEL),PforR FPE capitation,2024/25,7597873521,7444514826,153358695,98.0,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Programme for Results (KPEEL),PforR Disbursement to KISE,2024/25,552903013,426451506,126451507,77.1,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Programme for Results (KPEEL),PforR Recruitment of ICT interns,2024/25,210000000,150623011,59376989,71.7,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Programme for Results (KPEEL),PforR School examination and invigilation fees,2024/25,1420213545,0,1420213545,0.0,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Programme for Results (KPEEL),PforR total,2024/25,42890963501,38968922410,3922041091,90.9,Kshs,102,"Note 23 Program for Results (KPEEL, IDA & GPE)",
+Audit findings,Infrastructure grants paid after year-end (cut-off violation; transfers overstated),2024/25,,1395500000,,,Kshs,54,Auditor-General report,295 schools; paid July 2025
+Audit findings,Capitation (FPE+JSE+FDSE) not confirmed,2024/25,,92806469242,,,Kshs,55,Auditor-General report,Qualified opinion basis 2
+Audit findings,Receivables not confirmed,2024/25,,293486564,,,Kshs,55,Auditor-General report,"Incl. Kshs 39,919,131 foreign attache balance not refunded"
+Audit findings,e-Citizen revenue omitted (income & receivables understated),2024/25,,285193970,,,Kshs,55,Auditor-General report,"10,310,270 transferred + 274,883,700 payable"
+Audit findings,Payables to Postal Corporation omitted,2024/25,,1482472,,,Kshs,55,Auditor-General report,
+Audit findings,Receipts under-funding (emphasis of matter),2024/25,,3257455620,,,Kshs,56,Auditor-General report,2% of budget
+Audit findings,Unbudgeted asset acquisition (emphasis of matter),2024/25,,213029443,,,Kshs,56,Auditor-General report,52% above budget
+Audit findings,Infrastructure grants to 106 schools not on approved list,2024/25,,672500000,,,Kshs,57,Auditor-General report,Breach of PFM Act s.43(1)(a)
+Audit findings,Approved budget for 209 listed schools,2024/25,,756500000,,,Kshs,57,Auditor-General report,"Only Kshs 84,000,000 received"
+Audit findings,Amount actually received by 209 approved schools,2024/25,,84000000,,,Kshs,57,Auditor-General report,
+Audit findings,11 schools overfunded - amount received,2024/25,,381000000,,,Kshs,57,Auditor-General report,"Approved budget Kshs 97,000,000"
+Audit findings,57 schools underfunded - amount received,2024/25,,181500000,,,Kshs,57,Auditor-General report,"Approved budget Kshs 377,500,000"
+Audit findings,Payables outstanding over 3 years,2024/25,,70711912,,,Kshs,58,Auditor-General report,
+Audit findings,Total procurement in year,2024/25,,1824083215,,,Kshs,58,Auditor-General report,
+Audit findings,PPRA capacity building levy not remitted,2024/25,,547225,,,Kshs,58,Auditor-General report,0.03% levy
+Audit findings,Irregular direct procurement - media live coverage,2024/25,,7375000,,,Kshs,58,Auditor-General report,"National Conversation Forum, 24 Apr 2025"
+Audit findings,AGPO payments (youth/women/PWD),2024/25,,334560897,,,Kshs,59,Auditor-General report,18% vs 30% statutory minimum
+Audit findings,Nugatory interest on court fines,2024/25,,10445098,,,Kshs,59,Auditor-General report,
+Audit findings,Prior-year NEMIS re-engineering spend (value for money unconfirmed),2021/22,,239784833,,,Kshs,107-108,Auditor-General report,"FY2021/22, unresolved prior-year issue"
+Staffing,Staff in post vs approved establishment (Auditor-General),2024/25,9587,4890,4697,51.0,staff,60,Auditor-General report,"Understaffing 4,697"
+Staffing,Positions reported as overstaffed,2024/25,1052,436,616,41.4,staff,60,Auditor-General report,Report says overstaffing of 616; figures as worded appear transposed
+Staffing,Basic education staffing (Accounting Officer),2024/25,9853,4279,5574,43.4,staff,19,Statement by the Accounting Officer,"Deficit 5,574"
+Staffing,Quality assurance officers,2024/25,2603,447,2156,17.2,officers,19,Statement by the Accounting Officer,
+Performance against targets,Learners enrolled in public primary schools,2024/25,7100000,5814102,1285898,81.9,learners,22,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Learners in low-cost boarding primary schools,2024/25,147466,156649,-9183,106.2,learners,22,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Public primary schools with renovated infrastructure,2024/25,250,0,250,0.0,schools,22,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Toilets/WASH facilities constructed,2024/25,1053,843,210,80.1,facilities,23,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Pre-primary 2 learners transited to Grade 1,2024/25,2888810,2902300,-13490,100.5,learners,25,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Learners enrolled in ACE centres,2024/25,151000,123730,27270,81.9,learners,27,Statement of Performance Against Predetermined Objectives,
+Performance against targets,New primary teacher training colleges completed,2024/25,4,0,4,0.0,colleges,26,Statement of Performance Against Predetermined Objectives,
+Performance against targets,PTTCs with asbestos replaced,2024/25,4,0,4,0.0,colleges,26,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Students enrolled in public secondary schools,2024/25,4285671,3268616,1017055,76.3,students,29,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Learners enrolled in public Junior Secondary,2024/25,3212865,2994201,218664,93.2,learners,29,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Classrooms constructed in targeted public secondary schools,2024/25,439,0,439,0.0,classrooms,29,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Laboratories constructed in targeted public schools,2024/25,750,0,750,0.0,labs,29,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Classrooms in targeted junior public schools,2024/25,3000,0,3000,0.0,classrooms,29,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Laboratories in targeted public secondary schools,2024/25,471,0,471,0.0,labs,30,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Secondary schools provided with computing packages,2024/25,290,0,290,0.0,schools,30,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Junior schools provided with desktop computers,2024/25,300,0,300,0.0,schools,30,Statement of Performance Against Predetermined Objectives,
+Performance against targets,New Junior School classrooms built,2024/25,9500,11000,-1500,115.8,classrooms,30,Statement of Performance Against Predetermined Objectives,
+Performance against targets,SNE learners in public secondary boarding,2024/25,20066,23323,-3257,116.2,learners,35,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Learners assessed at Grade 3 (KEYA),2024/25,1306437,1395132,-88695,106.8,learners,36,Statement of Performance Against Predetermined Objectives,
+Performance against targets,Learners assessed at Grade 6 (KPSEA),2024/25,1283339,1313093,-29754,102.3,learners,36,Statement of Performance Against Predetermined Objectives,
+Performance against targets,KCSE candidates examined,2024/25,903304,962512,-59208,106.6,candidates,37,Statement of Performance Against Predetermined Objectives,
+"Derived (calculated, not in report)",Implied FPE capitation per learner,2024/25,1420,1308,112,92.1,Kshs per learner,"55, 22, 29",Calculated: capitation / NEMIS enrolment,"budget_or_target = official annual rate per Citizen Digital, 27 Jul 2025 (external); JSE rate not checked"
+"Derived (calculated, not in report)",Implied JSE capitation per learner,2024/25,,10167,,,Kshs per learner,"55, 22, 29",Calculated: capitation / NEMIS enrolment,Official rate not checked
+"Derived (calculated, not in report)",Implied FDSE capitation per learner,2024/25,22244,16752,5492,75.3,Kshs per learner,"55, 22, 29",Calculated: capitation / NEMIS enrolment,"budget_or_target = official annual rate per Citizen Digital, 27 Jul 2025 (external); JSE rate not checked"
