@@ -1,0 +1,8 @@
+# Source PDF is ~112 MB, above GitHub's 100 MB file limit. See data/raw/README.md.
+data/raw/*.pdf
+data/interim/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

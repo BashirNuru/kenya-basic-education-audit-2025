@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and the original Auditor-General report."
+title: "State of Basic Education in Kenya: an audit data project (FY2024/25)"
+authors:
+  - family-names: Nuru
+    given-names: Bashir
+repository-code: "https://github.com/BashirNuru/kenya-basic-education-audit-2025"
+license: MIT
+date-released: 2026-12-12
